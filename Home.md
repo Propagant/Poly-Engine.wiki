@@ -11,3 +11,5 @@ Use *right panel* to learn more about the Poly Engine.
 • [6. Examples](https://github.com/Propagant/Poly-Engine/wiki/6.-Examples)\
 \
 • [Poly Engine - Drawing editor](https://github.com/Propagant/Poly-Engine/wiki/Poly-Engine-Drawing)
+
+![Example_Gravity](https://user-images.githubusercontent.com/22862602/67623520-53ce8580-f826-11e9-8f5d-f346808bdec3.gif)
