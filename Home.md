@@ -1,6 +1,8 @@
 ![PolyEngine_Wide](https://user-images.githubusercontent.com/22862602/67622753-950e6780-f81d-11e9-95f9-f547ce37bd7c.png)\
 Welcome to the **Poly Engine wiki**!\
-Actual engine version is **1.0** (Official first release)
+Actual engine version is **1.0** (Official first release)\
+**Last version overview:**\
+[![IMAGE ALT TEXT HERE](https://img.youtube.com/vi/XsFzzHf8yDU/0.jpg)](https://www.youtube.com/watch?v=XsFzzHf8yDU)
 
 To follow the latest news about the engine, follow me on:\
 **[Twitter](https://twitter.com/matej_vanco)**\
