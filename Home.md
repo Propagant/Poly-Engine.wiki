@@ -4,9 +4,10 @@ Welcome to the **Poly Engine wiki**!
 Use *right panel* to learn more about the Poly Engine.
 
 • [1. Introduction & About](https://github.com/Propagant/Poly-Engine/wiki/1.-Introduction-&-About)\
-• [2. Visual Programming](https://github.com/Propagant/Poly-Engine/wiki/2.-Visual-Programming)\
-• [3. Source Programming](https://github.com/Propagant/Poly-Engine/wiki/3.-Source-Programming)\
-• [4. Language Semantics](https://github.com/Propagant/Poly-Engine/wiki/4.-Semantics)\
-• [5. Examples](https://github.com/Propagant/Poly-Engine/wiki/5.-Examples)\
+• [3. Editor Workspace](https://github.com/Propagant/Poly-Engine/wiki/2.-Editor-Workspace)\
+• [3. Visual Programming](https://github.com/Propagant/Poly-Engine/wiki/3.-Visual-Programming)\
+• [4. Source Programming](https://github.com/Propagant/Poly-Engine/wiki/4.-Source-Programming)\
+• [5. Language Semantics](https://github.com/Propagant/Poly-Engine/wiki/5.-Semantics)\
+• [6. Examples](https://github.com/Propagant/Poly-Engine/wiki/6.-Examples)\
 \
 • [Poly Engine - Drawing editor](https://github.com/Propagant/Poly-Engine/wiki/Poly-Engine-Drawing)
