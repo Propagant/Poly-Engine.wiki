@@ -17,7 +17,7 @@ Use *right panel* to learn more about the Poly Engine.
 • [4. Source Programming](https://github.com/Propagant/Poly-Engine/wiki/4.-Source-Programming)\
 • [5. Language Semantics](https://github.com/Propagant/Poly-Engine/wiki/5.-Semantics)\
 • [6. Examples](https://github.com/Propagant/Poly-Engine/wiki/6.-Examples)\
-\
+• [Poly Engine - Standalone Build](https://github.com/Propagant/Poly-Engine/wiki/Poly-Engine---Standalone-Build)\
 • [Poly Engine - Drawing editor](https://github.com/Propagant/Poly-Engine/wiki/Poly-Engine-Drawing)
 
 ![Example_Gravity](https://user-images.githubusercontent.com/22862602/67623520-53ce8580-f826-11e9-8f5d-f346808bdec3.gif)
