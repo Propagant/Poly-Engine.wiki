@@ -18,6 +18,6 @@ Use *right panel* to learn more about the Poly Engine.
 • [3. Visual Programming](https://github.com/Propagant/Poly-Engine/wiki/3.-Visual-Programming)\
 • [4. Source Programming](https://github.com/Propagant/Poly-Engine/wiki/4.-Source-Programming)\
 • [5. Language Semantics](https://github.com/Propagant/Poly-Engine/wiki/5.-Semantics)\
-• [6. Examples](https://github.com/Propagant/Poly-Engine/wiki/6.-Examples)\
+• [6. Tutorials](https://github.com/Propagant/Poly-Engine/wiki/6.-Tutorials)\
 • [Poly Engine - Standalone Build](https://github.com/Propagant/Poly-Engine/wiki/Poly-Engine---Standalone-Build)\
 • [Poly Engine - Drawing editor](https://github.com/Propagant/Poly-Engine/wiki/Poly-Engine-Drawing)
