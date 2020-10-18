@@ -1,8 +1,10 @@
 ![PolyEngine_Wide](https://user-images.githubusercontent.com/22862602/67622753-950e6780-f81d-11e9-95f9-f547ce37bd7c.png)\
-Welcome to the **Poly Engine wiki**!\
-Actual engine version is **1.0** (Official first release)\
+Welcome to the **Poly Engine wiki**!
+
+
+Actual engine version is **1.1** (Official second release)\
 **Last version overview:**\
-[![IMAGE ALT TEXT HERE](https://img.youtube.com/vi/XsFzzHf8yDU/0.jpg)](https://www.youtube.com/watch?v=XsFzzHf8yDU)
+[![IMAGE ALT TEXT HERE](https://user-images.githubusercontent.com/22862602/96371282-31cdc180-1161-11eb-8058-5e7ca821cbb6.jpg)](https://www.youtube.com/watch?v=r_yk8OJIOvM&ab_channel=MatejVanco)
 
 To follow the latest news about the engine, follow me on:\
 **[Twitter](https://twitter.com/matej_vanco)**\
@@ -19,5 +21,3 @@ Use *right panel* to learn more about the Poly Engine.
 • [6. Examples](https://github.com/Propagant/Poly-Engine/wiki/6.-Examples)\
 • [Poly Engine - Standalone Build](https://github.com/Propagant/Poly-Engine/wiki/Poly-Engine---Standalone-Build)\
 • [Poly Engine - Drawing editor](https://github.com/Propagant/Poly-Engine/wiki/Poly-Engine-Drawing)
-
-![Example_Gravity](https://user-images.githubusercontent.com/22862602/67623520-53ce8580-f826-11e9-8f5d-f346808bdec3.gif)
