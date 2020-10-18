@@ -11,4 +11,4 @@
 **8. Tool - Special drawing (Hold mouse button and move)**\
 **9. Selected Color**\
 **10. Tool - Fill**\
-**11. Tool - Eraser**\
+**11. Tool - Eraser**
