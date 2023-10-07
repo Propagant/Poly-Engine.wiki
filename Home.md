@@ -14,5 +14,5 @@ Choose one of the categories below or explore the *right panel* to learn more ab
 • [6. Tutorials](https://github.com/Propagant/Poly-Engine/wiki/6.-Tutorials)\
 • [Poly Engine - Standalone Build](https://github.com/Propagant/Poly-Engine/wiki/Poly-Engine---Standalone-Build)\
 • [Poly Engine - Drawing editor](https://github.com/Propagant/Poly-Engine/wiki/Poly-Engine-Drawing)\
-• [Poly Engine - Animation editor](https://github.com/Propagant/Poly-Engine/wiki/Poly-Engine-Drawing)\
-• [Poly Engine - Sound editor](https://github.com/Propagant/Poly-Engine/wiki/Poly-Engine-Drawing)
+• [Poly Engine - Animation editor](https://github.com/Propagant/Poly-Engine/wiki/Poly-Engine-Animation-Editor)\
+• [Poly Engine - Audio editor](https://github.com/Propagant/Poly-Engine/wiki/Poly-Engine-Audio-Editor)
