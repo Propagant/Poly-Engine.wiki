@@ -8,11 +8,11 @@ Choose one of the categories below or explore the *right panel* to learn more ab
 
 • [1. Introduction & About](https://github.com/Propagant/Poly-Engine/wiki/1.-Introduction-&-About)\
 • [2. Editor Workspace](https://github.com/Propagant/Poly-Engine/wiki/2.-Editor-Workspace)\
-• [3. Visual Scripting Editor](https://github.com/Propagant/Poly-Engine/wiki/3.-Visual-Programming)\
-• [4. Programming Language](https://github.com/Propagant/Poly-Engine/wiki/4.-Source-Programming)\
+• [3. Visual Scripting Editor](https://github.com/Propagant/Poly-Engine/wiki/3.-Visual-Scripting-Editor)\
+• [4. Programming Language](https://github.com/Propagant/Poly-Engine/wiki/4.-Programming-Language)\
 • [5. Language Semantics](https://github.com/Propagant/Poly-Engine/wiki/5.-Semantics)\
 • [6. Tutorials](https://github.com/Propagant/Poly-Engine/wiki/6.-Tutorials)\
 • [Poly Engine - Standalone Build](https://github.com/Propagant/Poly-Engine/wiki/Poly-Engine---Standalone-Build)\
-• [Poly Engine - Drawing editor](https://github.com/Propagant/Poly-Engine/wiki/Poly-Engine-Drawing)\
+• [Poly Engine - Drawing editor](https://github.com/Propagant/Poly-Engine/wiki/Poly-Engine-Drawing-Editor)\
 • [Poly Engine - Animation editor](https://github.com/Propagant/Poly-Engine/wiki/Poly-Engine-Animation-Editor)\
 • [Poly Engine - Audio editor](https://github.com/Propagant/Poly-Engine/wiki/Poly-Engine-Audio-Editor)
